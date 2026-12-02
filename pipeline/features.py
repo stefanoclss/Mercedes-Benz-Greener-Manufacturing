@@ -1,7 +1,7 @@
 """Stage 2 · Interpretable Feature Engineering (`pipeline/features.py`).
 
 Synthesized by sovLoop (Model: qwen3.5:9b)
-Active Operations: passthrough
+Active Operations: manifold_svd_ica_features
 """
 
 from __future__ import annotations
@@ -9,7 +9,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-ACTIVE_FEATURE_OPS: tuple[str, ...] = ()
+ACTIVE_FEATURE_OPS: tuple[str, ...] = ('manifold_svd_ica_features',)
 PRIORITY_SIGNAL_COLUMNS: list[str] = ['X314', 'X29', 'X118', 'X127', 'X315', 'X261']
 
 
